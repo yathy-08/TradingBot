@@ -1,0 +1,6 @@
+2026-02-13 12:49:18,717 - TradingBot - INFO - Placing MARKET BUY order for 0.001 BTCUSDT
+2026-02-13 12:49:19,378 - TradingBot - ERROR - FAILURE: Binance API Error: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-13 12:50:52,692 - TradingBot - INFO - Placing MARKET BUY order for 0.01 BTCUSDT
+2026-02-13 12:50:53,352 - TradingBot - INFO - SUCCESS: OrderID: 12236521653 | Status: NEW | AvgPrice: 0.00
+2026-02-13 12:52:10,612 - TradingBot - INFO - Placing LIMIT SELL order for 0.01 BTCUSDT
+2026-02-13 12:52:11,499 - TradingBot - INFO - SUCCESS: OrderID: 12236544406 | Status: NEW | AvgPrice: 0.00
